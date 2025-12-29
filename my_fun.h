@@ -5,9 +5,8 @@
 
 void open_editor(const char *editor, const char *file);
 int read_dfa_file(const char *filename, DFA * dfa);
-int parser_header_line(char *line, DFA * dfa);
-int parser_transition_file(char *line, DFA * dfa);
-int add_transition(DFA * dfa, int from, char symbol, int to);
+void minimize_dfa(DFA *original, DFA *minimized);
+void print_dfa(DFA *dfa, const char *title);
 void trim(char *s);
 
 #endif

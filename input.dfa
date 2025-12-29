@@ -1,10 +1,16 @@
-states: 6
+states: 7
 alphabet: a b
 start: 0
-final: 2 5
+final: 3 4
 0 a 1
-0 b 3
-1 a 2
+0 b 2
+1 a 3
 1 b 4
-3 a 5
-4 b 2
+2 a 3
+2 b 4
+3 a 3
+3 b 3
+4 a 4
+4 b 4
+6 a 6
+6 b 6

@@ -35,7 +35,4 @@ Follow these steps to compile and run the project in a terminal/Linux environmen
 Use `gcc` to compile the source code, There is MAKEFILE so:
 ```bash
 make
-and then:
-```bash
-./dfa_minimization
 

@@ -32,7 +32,10 @@ The minimization process consists of two main stages:
 Follow these steps to compile and run the project in a terminal/Linux environment:
 
 ### 1. Compilation
-Use `gcc` to compile the source code, There is MAKEFILE so run:
+Use `gcc` to compile the source code, There is MAKEFILE so:
 ```bash
 make
+and then:
+```bash
+./dfa_minimization
 
